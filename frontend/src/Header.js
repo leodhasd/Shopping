@@ -91,4 +91,56 @@ const Header = () => {
   )
 }
 
+/**
+ * Site footer with quick navigation, category links, and store info.
+ */
+export const Footer = () => {
+  return (
+    <footer className='footer-container'>
+      <div className='footer-content'>
+        <div className='footer-section'>
+          <img
+            height={'55px'}
+            src='https://cdn.cartpe.in/images/store_logo_sm/69906fd20664a.jpeg'
+            alt='store logo'
+          />
+          <p className='footer-tagline'>
+            Your one-stop online store for Electronics, Fashion, and Home &amp; Kitchen essentials.
+          </p>
+        </div>
+
+        <div className='footer-section'>
+          <h4>Quick Links</h4>
+          <ul className='footer-links'>
+            <li><Link to='/home'>Home</Link></li>
+            <li><Link to='/shop'>Shop</Link></li>
+            <li><Link to='/cato'>Category</Link></li>
+            <li><Link to='/likes'>Liked Products</Link></li>
+            <li><Link to='/cart'>Cart</Link></li>
+          </ul>
+        </div>
+
+        <div className='footer-section'>
+          <h4>Categories</h4>
+          <ul className='footer-links'>
+            <li><Link to='/shop?category=Electronics'>Electronics</Link></li>
+            <li><Link to='/shop?category=Fashion'>Fashion</Link></li>
+            <li><Link to='/shop?category=Home%20%26%20Kitchen'>Home &amp; Kitchen</Link></li>
+          </ul>
+        </div>
+
+        <div className='footer-section'>
+          <h4>Customer Care</h4>
+          <p className='footer-info'>Free Shipping Available</p>
+          <p className='footer-info'>Support: support@shoppingstore.com</p>
+        </div>
+      </div>
+
+      <div className='footer-bottom'>
+        <p>© {new Date().getFullYear()} Shopping Store. All rights reserved.</p>
+      </div>
+    </footer>
+  )
+}
+
 export default Header
