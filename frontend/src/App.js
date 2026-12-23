@@ -1,7 +1,6 @@
-import logo from './logo.svg';
 import './App.css';
 import Header from './Header';
-import { Route, Router ,Routes} from 'react-router-dom';
+import { Route, Routes } from 'react-router-dom';
 import Shop from './Shop';
 import Catogory from './Catogory';
 import Home from './Home';

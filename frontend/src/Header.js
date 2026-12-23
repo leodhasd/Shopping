@@ -39,7 +39,7 @@ const Header = () => {
   return (
     <>
       <div className='scroll-container'>
-        <marquee>Free Shipping Available</marquee>
+        <span className='scroll-text'>Free Shipping Available</span>
       </div>
 
       <div className='header-container'>
